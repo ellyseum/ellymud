@@ -1,0 +1,13 @@
+title = "fixture"
+
+[server]
+port = 8023
+tags = ["a", "b"]
+
+[[rooms]]
+id = "start"
+exits = 2
+
+[[rooms]]
+id = "hall"
+exits = 1
