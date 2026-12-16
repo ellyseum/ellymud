@@ -115,7 +115,7 @@
     "winston-daily-rotate-file": "^4.7.1",
     "ws": "^8.13.0",
     "yargs": "^17.7.2",
-    "yargs-parser": "^21.1.1"
+    "yargs-parser": "^22.0.0"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",
