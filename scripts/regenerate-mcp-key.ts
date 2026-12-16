@@ -50,7 +50,7 @@ function main(): void {
   process.stdout.write('       set -a; source .env; set +a\n');
   process.stdout.write('  2. Restart the MCP server (so it picks up the new key)\n');
   process.stdout.write(
-    '  3. Restart Claude Code (so .claude/mcp.json substitutes the new value)\n\n'
+    '  3. Restart your MCP client so it sends the new key\n\n'
   );
 }
 

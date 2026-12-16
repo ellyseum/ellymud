@@ -1,6 +1,7 @@
 # EllyMUD
 
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-green.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![Quality](https://github.com/ellyseum/ellymud/actions/workflows/quality.yml/badge.svg)](https://github.com/ellyseum/ellymud/actions/workflows/quality.yml)
+[![License: AGPL-3.0](https://img.shields.io/github/license/ellyseum/ellymud)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20.19-brightgreen)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
 
@@ -78,8 +79,6 @@ EllyMUD exposes a Model Context Protocol server on port 3100 with API-key auth, 
 | Development | [`docs/development.md`](docs/development.md) |
 | Troubleshooting | [`docs/troubleshooting.md`](docs/troubleshooting.md) |
 
-For contributor conventions, build commands, and architecture in detail, read [`AGENTS.md`](AGENTS.md).
-
 ## Development
 
 ```bash
@@ -95,7 +94,10 @@ AGPL-3.0-or-later — see [`LICENSE`](LICENSE).
 
 Commercial licensing available on request via <https://github.com/ellyseum>.
 
-## Issues & discussion
+## Issues
 
-- [GitHub Issues](https://github.com/ellyseum/ellymud/issues)
-- [GitHub Discussions](https://github.com/ellyseum/ellymud/discussions)
+[GitHub Issues](https://github.com/ellyseum/ellymud/issues) is the place for bug reports and questions. Security reports go through the repository's Security tab ("Report a vulnerability"); see [`SECURITY.md`](SECURITY.md).
+
+This repository does not accept outside contributions; issues are welcome.
+
+Author: [ellyseum](https://github.com/ellyseum)

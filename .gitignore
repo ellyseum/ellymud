@@ -106,10 +106,18 @@ backups/
 
 pull_request_description.md
 
-# Claude — track project config; only per-developer state is ignored
-.claude/settings.local.json
+# Agentic-dev artifacts
+.claude/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.cursor/
+.cursorrules
+.github/copilot-instructions.md
+.context/
+.omega/
+plans/
+docs/superpowers/
 data/quest-progress.json
 data/merchant-state.json
-.claude/scheduled_tasks.lock
-.claude/plans/
 .cordyceps/

@@ -71,8 +71,7 @@ Ensure you have the following installed:
 
 ```
 ellymud/
-├── .github/              # GitHub configuration
-│   └── copilot-instructions.md
+├── .github/              # GitHub configuration (workflows, dependabot)
 ├── data/                 # JSON data files
 │   ├── rooms/
 │   ├── users/
