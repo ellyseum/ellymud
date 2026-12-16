@@ -25,8 +25,7 @@ export interface DerivedTerm {
 
 /** How max value for the pool is computed. */
 export type ResourceSizing =
-  | { kind: 'fixed'; value: number }
-  | { kind: 'derived'; base: number; terms: DerivedTerm[] };
+  { kind: 'fixed'; value: number } | { kind: 'derived'; base: number; terms: DerivedTerm[] };
 
 /**
  * Stat-derived contribution to a regen formula. Each term sums the named

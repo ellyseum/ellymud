@@ -51,11 +51,7 @@ export interface CombatContext {
    * care can ignore it.
    */
   attackKind?:
-    | 'player-melee'
-    | 'player-spell'
-    | 'player-combat-ability'
-    | 'npc-aggro'
-    | 'npc-counter';
+    'player-melee' | 'player-spell' | 'player-combat-ability' | 'npc-aggro' | 'npc-counter';
 }
 
 export interface DamageBreakdown {

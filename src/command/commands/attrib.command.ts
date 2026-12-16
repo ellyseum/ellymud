@@ -44,13 +44,7 @@ const ATTR_MAP: Record<string, string> = {
 
 /** All valid attribute names */
 type AttributeName =
-  | 'strength'
-  | 'dexterity'
-  | 'agility'
-  | 'constitution'
-  | 'wisdom'
-  | 'intelligence'
-  | 'charisma';
+  'strength' | 'dexterity' | 'agility' | 'constitution' | 'wisdom' | 'intelligence' | 'charisma';
 
 /**
  * Calculate the cost to add 1 point based on how many points ALREADY ALLOCATED

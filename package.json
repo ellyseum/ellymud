@@ -109,7 +109,7 @@
     "reactflow": "^11.11.4",
     "socket.io": "^4.7.2",
     "socket.io-client": "^4.8.3",
-    "toml": "^3.0.0",
+    "toml": "^5.0.1",
     "uuid": "^9.0.1",
     "winston": "^3.17.0",
     "winston-daily-rotate-file": "^4.7.1",
