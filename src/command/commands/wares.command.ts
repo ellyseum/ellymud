@@ -20,8 +20,7 @@ export class WaresCommand implements Command {
 
     // Find merchant in room (must be a Merchant instance)
     const merchant = Array.from(room.npcs.values()).find((npc) => npc.isMerchant()) as
-      | Merchant
-      | undefined;
+      Merchant | undefined;
     if (!merchant) {
       writeMessageToClient(client, `${colors.yellow}There is no merchant here.${colors.reset}\r\n`);
       return;

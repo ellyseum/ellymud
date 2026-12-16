@@ -432,8 +432,7 @@ export class AbilityManager extends EventEmitter {
     if (!template) return { triggered: false };
 
     const procAbilityId = (template as unknown as Record<string, unknown>).procAbility as
-      | string
-      | undefined;
+      string | undefined;
     if (!procAbilityId) return { triggered: false };
 
     const ability = this.getAbility(procAbilityId);
@@ -485,8 +484,7 @@ export class AbilityManager extends EventEmitter {
     }
 
     const abilityId = (template as unknown as Record<string, unknown>).ability as
-      | string
-      | undefined;
+      string | undefined;
     if (!abilityId) {
       writeFormattedMessageToClient(
         client,
